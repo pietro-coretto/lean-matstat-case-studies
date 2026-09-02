@@ -1,0 +1,34 @@
+name = "SelectedStatisticalProblems"
+defaultTargets = ["SelectedStatisticalProblems"]
+
+# Shared elaboration options.  Declared once, at package scope (the
+# [leanOptions] table applies to every module built by this package), so that
+# they govern the compilation of all five case-study files, not a single root
+# file.
+[leanOptions]
+maxHeartbeats = 8000000
+maxRecDepth = 4000
+synthInstance.maxHeartbeats = 20000
+synthInstance.maxSize = 128
+relaxedAutoImplicit = false
+autoImplicit = false
+pp.fullNames = true
+pp.structureInstances = true
+pp.coercions.types = true
+pp.funBinderTypes = true
+pp.letVarTypes = true
+pp.piBinderTypes = true
+grind.warning = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.28.0"
+
+[[lean_lib]]
+name = "SelectedStatisticalProblems"
+# Build the library root, everything it imports, and the audit module that
+# imports the root (`axiom_audit`), which the default single-root target would
+# otherwise skip.  With this glob a plain `lake build` elaborates the whole
+# development and the axiom-profile lines appear in the build log.
+globs = ["SelectedStatisticalProblems", "SelectedStatisticalProblems.+"]
