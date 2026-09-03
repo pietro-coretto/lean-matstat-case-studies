@@ -103,17 +103,8 @@ Each annotated declaration is laid out in the same order: audit block, docstring
 
 ## READING THE ANNOTATIONS
 
-The source carries four kinds of structured comment tag: 
-- `[TEXTBOOK]` records an interpretive source anchor;
-- `[MATHLIB-DEP]` records library results relied upon; 
-- `[SORRY]` marks an admitted and therefore unverified step (no occurrence remains in this snapshot);
-- `[GAP]` documents an assumption or perimeter issue.
-
-Every `[GAP]` record carries a hypothesis identifier `(id)`, a source-anchor tier `(tier)`, and three fields: 
-- `(a) missing`, what the informal argument uses without stating; 
-- `(b) omitted`, where the cited source elides it; 
-- `(c) Lean resolution`, how the formal statement handles it.
-
+The source carries four kinds of structured comment tag: `[TEXTBOOK]` records an interpretive source anchor, `[MATHLIB-DEP]` records library results relied upon, `[SORRY]` marks an admitted and therefore unverified step (no occurrence remains in this snapshot), and `[GAP]` documents an assumption or perimeter issue.
+Every `[GAP]` record carries a hypothesis identifier `(id)`, a source-anchor tier `(tier)`, and three fields: `(a) missing`, what the informal argument uses without stating; `(b) omitted`, where the cited source elides it; `(c) Lean resolution`, how the formal statement handles it.
 Source-anchor labels are human-audited correspondence claims, not machine-certified facts.
 The supplement PDF explains the protocol and inventories every `[GAP]`.
 
