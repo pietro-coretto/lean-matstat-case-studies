@@ -14,27 +14,26 @@ This README is only a quick start.
 
 ## CONTENTS
 
-```
+<pre>
 .
-├── lean-toolchain 
-├── lakefile.toml
-├── lake-manifest.json
-├── BUILD_VERIFICATION.md
-├── LICENSE
-├── NOTICE
-├── .gitignore
-├── SelectedStatisticalProblems.lean
-└── SelectedStatisticalProblems/
-    ├── statistical_interfaces.lean
-    ├── slutsky_packaging.lean
-    ├── coverage_audit.lean
-    ├── case_01_MLE_consistency.lean
-    ├── case_02_score_domination.lean
-    ├── case_03_asymptotic_normality.lean
-    ├── case_04_hadamard_differentiability.lean
-    ├── case_05_lasso_oracle.lean
-    └── axiom_audit.lean
-```
+├── <a href="lean-toolchain">lean-toolchain</a>
+├── <a href="lakefile.toml">lakefile.toml</a>
+├── <a href="lake-manifest.json">lake-manifest.json</a>
+├── <a href="BUILD_VERIFICATION.md">BUILD_VERIFICATION.md</a>
+├── <a href="LICENSE">LICENSE</a>
+├── <a href="NOTICE">NOTICE</a>
+├── <a href="SelectedStatisticalProblems.lean">SelectedStatisticalProblems.lean</a>
+└── <a href="SelectedStatisticalProblems">SelectedStatisticalProblems/</a>
+    ├── <a href="SelectedStatisticalProblems/statistical_interfaces.lean">statistical_interfaces.lean</a>
+    ├── <a href="SelectedStatisticalProblems/slutsky_packaging.lean">slutsky_packaging.lean</a>
+    ├── <a href="SelectedStatisticalProblems/coverage_audit.lean">coverage_audit.lean</a>
+    ├── <a href="SelectedStatisticalProblems/case_01_MLE_consistency.lean">case_01_MLE_consistency.lean</a>
+    ├── <a href="SelectedStatisticalProblems/case_02_score_domination.lean">case_02_score_domination.lean</a>
+    ├── <a href="SelectedStatisticalProblems/case_03_asymptotic_normality.lean">case_03_asymptotic_normality.lean</a>
+    ├── <a href="SelectedStatisticalProblems/case_04_hadamard_differentiability.lean">case_04_hadamard_differentiability.lean</a>
+    ├── <a href="SelectedStatisticalProblems/case_05_lasso_oracle.lean">case_05_lasso_oracle.lean</a>
+    └── <a href="SelectedStatisticalProblems/axiom_audit.lean">axiom_audit.lean</a>
+</pre>
 
 The library root imports the interface, packaging, coverage-audit and case modules; `axiom_audit.lean`
 imports the root, and the library glob in `lakefile.toml` includes it, so `lake build` elaborates it too
