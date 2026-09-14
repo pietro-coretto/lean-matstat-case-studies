@@ -4,7 +4,7 @@
 
 This is the Lean 4 / Mathlib development accompanying the paper 
 _Statistical Theory in the Age of Machine-Assisted Mathematics: Rethinking How Theory Is Made and Taught_
-([preprint available on arXiv](www.arxiv.org))
+([preprint available, arXiv:2609.04481](https://arxiv.org/abs/2609.04481))
 It is a self-contained, reproducible snapshot: everything needed to build is here, including the dependency lockfile.
 Mathlib itself is not included; the commands below fetch it at the exact pinned revision.
 
