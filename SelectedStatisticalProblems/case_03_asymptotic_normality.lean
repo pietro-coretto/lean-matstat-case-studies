@@ -135,11 +135,11 @@ bound outside the almost-sure quantifier, so the statement cannot be
 instantiated at a data-dependent sequence $\tilde\theta_n(\omega)$ to yield
 `∀ᵐ ω ∂P, Tendsto (fun n => fn n ω (θ̃ n ω)) atTop (𝓝 (f θ₀))`.
 (tier) potential-drift - the obstruction is not stated as a condition in the
-anchored pages; it was escalated under the load-bearing rule of the auditing
-protocol rather than silently retained (documented, not assumed: no theorem
-depends on it as a hypothesis).  The repair is anchored: Ferguson (1996),
-Chs. 16-18, and Newey and McFadden (1994, Lemma 4.3), of which
-`random_arg_tendsto` is the analog.
+anchored pages; it was escalated under the protocol's rule for conditions the
+source does not support rather than silently retained (documented, not
+assumed: no theorem depends on it as a hypothesis).  The repair is anchored:
+Ferguson (1996), Chs. 16-18, and Newey and McFadden (1994, Lemma 4.3), of
+which `random_arg_tendsto` is the analog.
 (a) missing: acknowledgement that "the LLN" is a fixed-$\theta$ statement.
 (b) omitted: the compressed citation reuses "the LLN" for a moving argument.
 (c) Lean resolution: `pointwise_slln_fixed` exposes the fixed-$\theta$ shape,

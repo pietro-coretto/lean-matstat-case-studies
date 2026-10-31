@@ -314,7 +314,7 @@ in (DEV); a different deviation split would give a different constant.
 [GAP] strict positivity $\lambda > 0$ is required, not just $\lambda \ge 0$.
 (id) H5.6 - strict positivity of the tuning parameter.
 (tier) implied - the sources' calibration $\lambda = A\sigma\sqrt{(\log p)/n}$
-is positive, but positivity is never flagged as load-bearing.
+is positive, but positivity is never flagged as a condition the proof uses.
 (a) missing: textbooks write $\lambda \ge 0$ or leave the sign of $\lambda$
 implicit.
 (b) omitted: Bühlmann and van de Geer §6.2 use a positive $\lambda$ without
